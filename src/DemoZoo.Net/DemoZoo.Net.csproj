@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>DemoZoo.Net</PackageId>
+    <Description>Typed .NET client for the Demozoo API (demozoo.org): productions, releasers, parties, party series, platforms, production types and the live search.</Description>
+    <PackageTags>demozoo;demoscene;api;client</PackageTags>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <IncludeSymbols>true</IncludeSymbols>
+    <IncludeSource>true</IncludeSource>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.SourceLink.GitHub" PrivateAssets="All" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="DemoZoo.Net.Tests" />
+  </ItemGroup>
+
+</Project>

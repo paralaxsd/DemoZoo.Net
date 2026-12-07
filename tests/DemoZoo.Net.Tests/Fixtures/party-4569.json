@@ -1,0 +1,485 @@
+{
+ "url": "https://demozoo.org/api/v1/parties/4569/?format=json",
+ "demozoo_url": "https://demozoo.org/parties/4569/",
+ "id": 4569,
+ "name": "Revision 2023",
+ "tagline": "Back to the E-Werk",
+ "party_series": {
+  "url": "https://demozoo.org/api/v1/party_series/10/?format=json",
+  "demozoo_url": "https://demozoo.org/parties/series/10/",
+  "id": 10,
+  "name": "Revision",
+  "website": "https://revision-party.net"
+ },
+ "start_date": "2023-04-07",
+ "end_date": "2023-04-10",
+ "location": "Regionalverband Saarbrücken, Saarland, Germany",
+ "is_online": false,
+ "country_code": "DE",
+ "latitude": 49.27722,
+ "longitude": 6.97028,
+ "website": "https://2023.revision-party.net/",
+ "invitations": [
+  {
+   "url": "https://demozoo.org/api/v1/productions/321305/?format=json",
+   "demozoo_url": "https://demozoo.org/productions/321305/",
+   "id": 321305,
+   "title": "Are You Ready?",
+   "author_nicks": [
+    {
+     "name": "Ctrl-Alt-Elite",
+     "abbreviation": "",
+     "releaser": {
+      "url": "https://demozoo.org/api/v1/releasers/136637/?format=json",
+      "id": 136637,
+      "name": "Ctrl-Alt-Elite",
+      "is_group": true
+     }
+    },
+    {
+     "name": "Danish Underpants Brigade",
+     "abbreviation": "DUB",
+     "releaser": {
+      "url": "https://demozoo.org/api/v1/releasers/4226/?format=json",
+      "id": 4226,
+      "name": "Danish Underpants Brigade",
+      "is_group": true
+     }
+    }
+   ],
+   "author_affiliation_nicks": [],
+   "release_date": "2023-03-17",
+   "supertype": "production",
+   "platforms": [
+    {
+     "url": "https://demozoo.org/api/v1/platforms/12/?format=json",
+     "id": 12,
+     "name": "Browser"
+    },
+    {
+     "url": "https://demozoo.org/api/v1/platforms/1/?format=json",
+     "id": 1,
+     "name": "Windows"
+    }
+   ],
+   "types": [
+    {
+     "url": "https://demozoo.org/api/v1/production_types/1/?format=json",
+     "id": 1,
+     "name": "Demo",
+     "supertype": "production"
+    },
+    {
+     "url": "https://demozoo.org/api/v1/production_types/11/?format=json",
+     "id": 11,
+     "name": "Invitation",
+     "supertype": "production"
+    }
+   ],
+   "tags": [
+    "cables",
+    "electron.js"
+   ]
+  }
+ ],
+ "releases": [
+  {
+   "url": "https://demozoo.org/api/v1/productions/322667/?format=json",
+   "demozoo_url": "https://demozoo.org/productions/322667/",
+   "id": 322667,
+   "title": "Dreams 40",
+   "author_nicks": [
+    {
+     "name": "Void",
+     "abbreviation": "",
+     "releaser": {
+      "url": "https://demozoo.org/api/v1/releasers/10054/?format=json",
+      "id": 10054,
+      "name": "Void",
+      "is_group": true
+     }
+    }
+   ],
+   "author_affiliation_nicks": [],
+   "release_date": "2023-04-09",
+   "supertype": "production",
+   "platforms": [
+    {
+     "url": "https://demozoo.org/api/v1/platforms/6/?format=json",
+     "id": 6,
+     "name": "Amiga AGA"
+    }
+   ],
+   "types": [
+    {
+     "url": "https://demozoo.org/api/v1/production_types/9/?format=json",
+     "id": 9,
+     "name": "Pack",
+     "supertype": "production"
+    }
+   ],
+   "tags": [
+    "dreams"
+   ]
+  }
+ ],
+ "competitions": [
+  {
+   "id": 17795,
+   "demozoo_url": "https://demozoo.org/competitions/17795/",
+   "name": "256 Byte Intro",
+   "shown_date": "2023-04-08",
+   "platform": {
+    "url": "https://demozoo.org/api/v1/platforms/4/?format=json",
+    "id": 4,
+    "name": "MS-Dos"
+   },
+   "production_type": {
+    "url": "https://demozoo.org/api/v1/production_types/19/?format=json",
+    "id": 19,
+    "name": "256b Intro",
+    "supertype": "production"
+   },
+   "results": [
+    {
+     "position": 1,
+     "ranking": "1",
+     "score": "1392",
+     "production": {
+      "url": "https://demozoo.org/api/v1/productions/322387/?format=json",
+      "demozoo_url": "https://demozoo.org/productions/322387/",
+      "id": 322387,
+      "title": "GAIA - Poetry Of Life",
+      "author_nicks": [
+       {
+        "name": "Marquee Design",
+        "abbreviation": "MQD",
+        "releaser": {
+         "url": "https://demozoo.org/api/v1/releasers/106358/?format=json",
+         "id": 106358,
+         "name": "Marquee Design",
+         "is_group": true
+        }
+       }
+      ],
+      "author_affiliation_nicks": [],
+      "release_date": "2023-04-08",
+      "supertype": "production",
+      "platforms": [
+       {
+        "url": "https://demozoo.org/api/v1/platforms/4/?format=json",
+        "id": 4,
+        "name": "MS-Dos"
+       }
+      ],
+      "types": [
+       {
+        "url": "https://demozoo.org/api/v1/production_types/19/?format=json",
+        "id": 19,
+        "name": "256b Intro",
+        "supertype": "production"
+       }
+      ],
+      "tags": [
+       "raycasting",
+       "tiny-intro-with-sound"
+      ]
+     }
+    },
+    {
+     "position": 2,
+     "ranking": "2",
+     "score": "1340",
+     "production": {
+      "url": "https://demozoo.org/api/v1/productions/322386/?format=json",
+      "demozoo_url": "https://demozoo.org/productions/322386/",
+      "id": 322386,
+      "title": "Crevice",
+      "author_nicks": [
+       {
+        "name": "Gopher",
+        "abbreviation": "",
+        "releaser": {
+         "url": "https://demozoo.org/api/v1/releasers/929/?format=json",
+         "id": 929,
+         "name": "Gopher",
+         "is_group": false
+        }
+       }
+      ],
+      "author_affiliation_nicks": [
+       {
+        "name": "Alcatraz",
+        "abbreviation": "ATZ",
+        "releaser": {
+         "url": "https://demozoo.org/api/v1/releasers/738/?format=json",
+         "id": 738,
+         "name": "Alcatraz",
+         "is_group": true
+        }
+       }
+      ],
+      "release_date": "2023-04-08",
+      "supertype": "production",
+      "platforms": [
+       {
+        "url": "https://demozoo.org/api/v1/platforms/4/?format=json",
+        "id": 4,
+        "name": "MS-Dos"
+       }
+      ],
+      "types": [
+       {
+        "url": "https://demozoo.org/api/v1/production_types/18/?format=json",
+        "id": 18,
+        "name": "128b Intro",
+        "supertype": "production"
+       }
+      ],
+      "tags": [
+       "raycasting",
+       "tiny-intro-with-sound",
+       "grayscale"
+      ]
+     }
+    },
+    {
+     "position": 3,
+     "ranking": "3",
+     "score": "1165",
+     "production": {
+      "url": "https://demozoo.org/api/v1/productions/322385/?format=json",
+      "demozoo_url": "https://demozoo.org/productions/322385/",
+      "id": 322385,
+      "title": "Atlantis",
+      "author_nicks": [
+       {
+        "name": "HellMood",
+        "abbreviation": "",
+        "releaser": {
+         "url": "https://demozoo.org/api/v1/releasers/49561/?format=json",
+         "id": 49561,
+         "name": "HellMood",
+         "is_group": false
+        }
+       }
+      ],
+      "author_affiliation_nicks": [
+       {
+        "name": "Desire",
+        "abbreviation": "DSR",
+        "releaser": {
+         "url": "https://demozoo.org/api/v1/releasers/1077/?format=json",
+         "id": 1077,
+         "name": "Desire",
+         "is_group": true
+        }
+       }
+      ],
+      "release_date": "2023-04-08",
+      "supertype": "production",
+      "platforms": [
+       {
+        "url": "https://demozoo.org/api/v1/platforms/4/?format=json",
+        "id": 4,
+        "name": "MS-Dos"
+       }
+      ],
+      "types": [
+       {
+        "url": "https://demozoo.org/api/v1/production_types/19/?format=json",
+        "id": 19,
+        "name": "256b Intro",
+        "supertype": "production"
+       }
+      ],
+      "tags": []
+     }
+    }
+   ]
+  },
+  {
+   "id": 17791,
+   "demozoo_url": "https://demozoo.org/competitions/17791/",
+   "name": "3D Graphics",
+   "shown_date": "2023-04-08",
+   "platform": null,
+   "production_type": {
+    "url": "https://demozoo.org/api/v1/production_types/57/?format=json",
+    "id": 57,
+    "name": "3D Model",
+    "supertype": "graphics"
+   },
+   "results": [
+    {
+     "position": 1,
+     "ranking": "1",
+     "score": "1084",
+     "production": {
+      "url": "https://demozoo.org/api/v1/productions/322330/?format=json",
+      "demozoo_url": "https://demozoo.org/graphics/322330/",
+      "id": 322330,
+      "title": "Delorean Dreamscape",
+      "author_nicks": [
+       {
+        "name": "KD",
+        "abbreviation": "",
+        "releaser": {
+         "url": "https://demozoo.org/api/v1/releasers/130830/?format=json",
+         "id": 130830,
+         "name": "KD",
+         "is_group": false
+        }
+       }
+      ],
+      "author_affiliation_nicks": [
+       {
+        "name": "Nuance",
+        "abbreviation": "NCE",
+        "releaser": {
+         "url": "https://demozoo.org/api/v1/releasers/237/?format=json",
+         "id": 237,
+         "name": "Nuance",
+         "is_group": true
+        }
+       }
+      ],
+      "release_date": "2023-04-08",
+      "supertype": "graphics",
+      "platforms": [],
+      "types": [
+       {
+        "url": "https://demozoo.org/api/v1/production_types/57/?format=json",
+        "id": 57,
+        "name": "3D Model",
+        "supertype": "graphics"
+       }
+      ],
+      "tags": [
+       "blender"
+      ]
+     }
+    },
+    {
+     "position": 2,
+     "ranking": "2",
+     "score": "974",
+     "production": {
+      "url": "https://demozoo.org/api/v1/productions/322332/?format=json",
+      "demozoo_url": "https://demozoo.org/graphics/322332/",
+      "id": 322332,
+      "title": "\"Louis Armstrong On The Sunny Side Of The Street\"",
+      "author_nicks": [
+       {
+        "name": "Luisa",
+        "abbreviation": "",
+        "releaser": {
+         "url": "https://demozoo.org/api/v1/releasers/43627/?format=json",
+         "id": 43627,
+         "name": "Luisa",
+         "is_group": false
+        }
+       }
+      ],
+      "author_affiliation_nicks": [
+       {
+        "name": "Poo-Brain",
+        "abbreviation": "",
+        "releaser": {
+         "url": "https://demozoo.org/api/v1/releasers/34777/?format=json",
+         "id": 34777,
+         "name": "Poo-Brain",
+         "is_group": true
+        }
+       },
+       {
+        "name": "Rabenauge",
+        "abbreviation": "RAB",
+        "releaser": {
+         "url": "https://demozoo.org/api/v1/releasers/3625/?format=json",
+         "id": 3625,
+         "name": "Rabenauge",
+         "is_group": true
+        }
+       }
+      ],
+      "release_date": "2023-04-08",
+      "supertype": "graphics",
+      "platforms": [],
+      "types": [
+       {
+        "url": "https://demozoo.org/api/v1/production_types/57/?format=json",
+        "id": 57,
+        "name": "3D Model",
+        "supertype": "graphics"
+       }
+      ],
+      "tags": [
+       "blender",
+       "substance-painter"
+      ]
+     }
+    },
+    {
+     "position": 3,
+     "ranking": "3",
+     "score": "810",
+     "production": {
+      "url": "https://demozoo.org/api/v1/productions/322331/?format=json",
+      "demozoo_url": "https://demozoo.org/graphics/322331/",
+      "id": 322331,
+      "title": "Extraction Point",
+      "author_nicks": [
+       {
+        "name": "psykon",
+        "abbreviation": "",
+        "releaser": {
+         "url": "https://demozoo.org/api/v1/releasers/3814/?format=json",
+         "id": 3814,
+         "name": "psykon",
+         "is_group": false
+        }
+       }
+      ],
+      "author_affiliation_nicks": [
+       {
+        "name": "Mercury",
+        "abbreviation": "HG",
+        "releaser": {
+         "url": "https://demozoo.org/api/v1/releasers/3556/?format=json",
+         "id": 3556,
+         "name": "Mercury",
+         "is_group": true
+        }
+       }
+      ],
+      "release_date": "2023-04-08",
+      "supertype": "graphics",
+      "platforms": [],
+      "types": [
+       {
+        "url": "https://demozoo.org/api/v1/production_types/57/?format=json",
+        "id": 57,
+        "name": "3D Model",
+        "supertype": "graphics"
+       }
+      ],
+      "tags": [
+       "blender"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "external_links": [
+  {
+   "link_class": "CsdbEvent",
+   "url": "https://csdb.dk/event/?id=3261"
+  },
+  {
+   "link_class": "DemopartyNetParty",
+   "url": "https://www.demoparty.net/revision/revision-2023"
+  }
+ ]
+}

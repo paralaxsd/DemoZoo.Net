@@ -1,0 +1,209 @@
+{
+ "url": "https://demozoo.org/api/v1/productions/401699/?format=json",
+ "demozoo_url": "https://demozoo.org/productions/401699/",
+ "id": 401699,
+ "title": "Raster Magic",
+ "author_nicks": [
+  {
+   "name": "Fire Without Flames",
+   "abbreviation": "FWF",
+   "releaser": {
+    "url": "https://demozoo.org/api/v1/releasers/160270/?format=json",
+    "id": 160270,
+    "name": "Fire Without Flames",
+    "is_group": true
+   }
+  }
+ ],
+ "author_affiliation_nicks": [],
+ "release_date": "2026-12-05",
+ "supertype": "production",
+ "platforms": [
+  {
+   "url": "https://demozoo.org/api/v1/platforms/12/?format=json",
+   "id": 12,
+   "name": "Browser"
+  }
+ ],
+ "types": [
+  {
+   "url": "https://demozoo.org/api/v1/production_types/1/?format=json",
+   "id": 1,
+   "name": "Demo",
+   "supertype": "production"
+  }
+ ],
+ "credits": [
+  {
+   "nick": {
+    "name": "Opus 5.5",
+    "abbreviation": "",
+    "releaser": {
+     "url": "https://demozoo.org/api/v1/releasers/160290/?format=json",
+     "id": 160290,
+     "name": "Opus 5.5",
+     "is_group": false
+    }
+   },
+   "category": "Code",
+   "role": ""
+  },
+  {
+   "nick": {
+    "name": "Google Flow",
+    "abbreviation": "",
+    "releaser": {
+     "url": "https://demozoo.org/api/v1/releasers/160291/?format=json",
+     "id": 160291,
+     "name": "Google Flow",
+     "is_group": false
+    }
+   },
+   "category": "Music",
+   "role": ""
+  },
+  {
+   "nick": {
+    "name": "Hand",
+    "abbreviation": "",
+    "releaser": {
+     "url": "https://demozoo.org/api/v1/releasers/160292/?format=json",
+     "id": 160292,
+     "name": "Hand",
+     "is_group": false
+    }
+   },
+   "category": "Other",
+   "role": "Concept, Prompt"
+  },
+  {
+   "nick": {
+    "name": "Hand",
+    "abbreviation": "",
+    "releaser": {
+     "url": "https://demozoo.org/api/v1/releasers/160292/?format=json",
+     "id": 160292,
+     "name": "Hand",
+     "is_group": false
+    }
+   },
+   "category": "Code",
+   "role": "Tool"
+  }
+ ],
+ "download_links": [
+  {
+   "link_class": "BaseUrl",
+   "url": "https://fire-without-flam.es/opera/raster-magic/files/fwf-raster_magic-1.0.0-linux64.tar.gz"
+  },
+  {
+   "link_class": "BaseUrl",
+   "url": "https://fire-without-flam.es/opera/raster-magic/files/fwf-raster_magic-1.0.0-win64.zip"
+  }
+ ],
+ "external_links": [
+  {
+   "link_class": "BaseUrl",
+   "url": "https://fire-without-flam.es/opera/raster-magic/play/"
+  },
+  {
+   "link_class": "PouetProduction",
+   "url": "https://www.pouet.net/prod.php?which=107470"
+  }
+ ],
+ "release_parties": [],
+ "competition_placings": [
+  {
+   "position": 9,
+   "ranking": "",
+   "score": "",
+   "competition": {
+    "id": 21479,
+    "name": "AI Showcase",
+    "party": {
+     "url": "https://demozoo.org/api/v1/parties/5659/?format=json",
+     "demozoo_url": "https://demozoo.org/parties/5659/",
+     "id": 5659,
+     "name": "Inércia 2026",
+     "tagline": "",
+     "start_date": "2026-12-04",
+     "end_date": "2026-12-06",
+     "location": "Almada, District of Setúbal, Portugal",
+     "is_online": false,
+     "country_code": "PT",
+     "latitude": 38.68399,
+     "longitude": -9.14955,
+     "website": "https://2026.inercia.pt"
+    }
+   }
+  }
+ ],
+ "invitation_parties": [],
+ "screenshots": [
+  {
+   "original_url": "https://media.demozoo.org/screens/o/fb/4b/138e.396680.jpg",
+   "original_width": 2452,
+   "original_height": 1836,
+   "standard_url": "https://media.demozoo.org/screens/s/fb/4b/138e.396680.jpg",
+   "standard_width": 400,
+   "standard_height": 299,
+   "thumbnail_url": "https://media.demozoo.org/screens/t/fb/4b/138e.396680.jpg",
+   "thumbnail_width": 200,
+   "thumbnail_height": 149
+  },
+  {
+   "original_url": "https://media.demozoo.org/screens/o/a6/01/3458.396681.png",
+   "original_width": 2449,
+   "original_height": 1758,
+   "standard_url": "https://media.demozoo.org/screens/s/a6/01/3458.396681.jpg",
+   "standard_width": 400,
+   "standard_height": 287,
+   "thumbnail_url": "https://media.demozoo.org/screens/t/a6/01/3458.396681.jpg",
+   "thumbnail_width": 200,
+   "thumbnail_height": 143
+  },
+  {
+   "original_url": "https://media.demozoo.org/screens/o/28/63/4f46.396682.png",
+   "original_width": 2450,
+   "original_height": 1758,
+   "standard_url": "https://media.demozoo.org/screens/s/28/63/4f46.396682.jpg",
+   "standard_width": 400,
+   "standard_height": 287,
+   "thumbnail_url": "https://media.demozoo.org/screens/t/28/63/4f46.396682.jpg",
+   "thumbnail_width": 200,
+   "thumbnail_height": 143
+  },
+  {
+   "original_url": "https://media.demozoo.org/screens/o/01/c3/81e8.396683.png",
+   "original_width": 2450,
+   "original_height": 1757,
+   "standard_url": "https://media.demozoo.org/screens/s/01/c3/81e8.396683.jpg",
+   "standard_width": 400,
+   "standard_height": 286,
+   "thumbnail_url": "https://media.demozoo.org/screens/t/01/c3/81e8.396683.jpg",
+   "thumbnail_width": 200,
+   "thumbnail_height": 143
+  },
+  {
+   "original_url": "https://media.demozoo.org/screens/o/fc/c0/56c6.396684.png",
+   "original_width": 2450,
+   "original_height": 1758,
+   "standard_url": "https://media.demozoo.org/screens/s/fc/c0/56c6.396684.jpg",
+   "standard_width": 400,
+   "standard_height": 287,
+   "thumbnail_url": "https://media.demozoo.org/screens/t/fc/c0/56c6.396684.jpg",
+   "thumbnail_width": 200,
+   "thumbnail_height": 143
+  }
+ ],
+ "tags": [
+  "ai-generated-graphics",
+  "ai-generated-audio",
+  "ai-generated-code",
+  "ai-oneshot"
+ ],
+ "soundtracks": [],
+ "appearances_as_soundtrack": [],
+ "pack_contents": [],
+ "packed_in": []
+}

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "isRoot": true,
+  "tools": {
+    "nbgv": {
+      "version": "3.9.50",
+      "commands": [
+        "nbgv"
+      ],
+      "rollForward": false
+    },
+    "nuke.globaltool": {
+      "version": "10.1.0",
+      "commands": [
+        "nuke"
+      ],
+      "rollForward": false
+    },
+    "dotnet-reportgenerator-globaltool": {
+      "version": "5.5.3",
+      "commands": [
+        "reportgenerator"
+      ],
+      "rollForward": false
+    },
+    "fallout.globaltools": {
+      "version": "10.4.0-rc.4",
+      "commands": [
+        "fallout"
+      ],
+      "rollForward": false
+    }
+  }
+}

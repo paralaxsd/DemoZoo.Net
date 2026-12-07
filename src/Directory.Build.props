@@ -1,0 +1,21 @@
+<Project>
+
+  <Import Project="$([MSBuild]::GetPathOfFileAbove('Directory.Build.props', '$(MSBuildThisFileDirectory)../'))" />
+
+  <PropertyGroup>
+    <Authors>Paralax^Speckdrumm; Claude Opus</Authors>
+    <Company>Speckdrumm</Company>
+    <Copyright>© Speckdrumm 2026</Copyright>
+    <RepositoryUrl>https://github.com/paralaxsd/DemoZoo.Net</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/paralaxsd/DemoZoo.Net</PackageProjectUrl>
+    <RepositoryType>git</RepositoryType>
+    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <!-- XML docs -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+</Project>

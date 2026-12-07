@@ -1,0 +1,12 @@
+{
+ "count": 3,
+ "next": null,
+ "previous": "https://demozoo.org/api/v1/platforms/?format=json",
+ "results": [
+  {
+   "url": "https://demozoo.org/api/v1/platforms/5/?format=json",
+   "id": 5,
+   "name": "Amiga OCS/ECS"
+  }
+ ]
+}

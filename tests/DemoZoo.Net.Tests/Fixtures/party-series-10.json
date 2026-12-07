@@ -1,0 +1,54 @@
+{
+ "url": "https://demozoo.org/api/v1/party_series/10/?format=json",
+ "demozoo_url": "https://demozoo.org/parties/series/10/",
+ "id": 10,
+ "name": "Revision",
+ "website": "https://revision-party.net",
+ "parties": [
+  {
+   "url": "https://demozoo.org/api/v1/parties/14/?format=json",
+   "demozoo_url": "https://demozoo.org/parties/14/",
+   "id": 14,
+   "name": "Revision 2011",
+   "tagline": "",
+   "start_date": "2011-04-22",
+   "end_date": "2011-04-25",
+   "location": "Saarbrücken, Germany",
+   "is_online": false,
+   "country_code": "DE",
+   "latitude": 49.231495,
+   "longitude": 6.998338,
+   "website": "https://2011.revision-party.net/"
+  },
+  {
+   "url": "https://demozoo.org/api/v1/parties/933/?format=json",
+   "demozoo_url": "https://demozoo.org/parties/933/",
+   "id": 933,
+   "name": "Revision 2012",
+   "tagline": "",
+   "start_date": "2012-04-06",
+   "end_date": "2012-04-09",
+   "location": "Saarbrücken, Saarland, Germany",
+   "is_online": false,
+   "country_code": "DE",
+   "latitude": 49.2354,
+   "longitude": 6.98165,
+   "website": "https://2012.revision-party.net/"
+  },
+  {
+   "url": "https://demozoo.org/api/v1/parties/1479/?format=json",
+   "demozoo_url": "https://demozoo.org/parties/1479/",
+   "id": 1479,
+   "name": "Revision 2013",
+   "tagline": "",
+   "start_date": "2013-03-29",
+   "end_date": "2013-04-01",
+   "location": "Saarbrucken, Germany",
+   "is_online": false,
+   "country_code": "DE",
+   "latitude": 49.231491,
+   "longitude": 6.99833,
+   "website": "https://2013.revision-party.net/"
+  }
+ ]
+}

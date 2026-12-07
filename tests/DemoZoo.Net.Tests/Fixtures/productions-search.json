@@ -1,0 +1,115 @@
+{
+ "count": 7,
+ "next": null,
+ "previous": null,
+ "results": [
+  {
+   "url": "https://demozoo.org/api/v1/productions/188714/?format=json",
+   "demozoo_url": "https://demozoo.org/productions/188714/",
+   "id": 188714,
+   "title": "Second Reality",
+   "author_nicks": [
+    {
+     "name": "Dysposin",
+     "abbreviation": "",
+     "releaser": {
+      "url": "https://demozoo.org/api/v1/releasers/44256/?format=json",
+      "id": 44256,
+      "name": "Dysposin",
+      "is_group": false
+     }
+    }
+   ],
+   "author_affiliation_nicks": [],
+   "release_date": "2015-11",
+   "supertype": "production",
+   "platforms": [],
+   "types": [
+    {
+     "url": "https://demozoo.org/api/v1/production_types/1/?format=json",
+     "id": 1,
+     "name": "Demo",
+     "supertype": "production"
+    }
+   ],
+   "tags": [
+    "lost"
+   ]
+  },
+  {
+   "url": "https://demozoo.org/api/v1/productions/145154/?format=json",
+   "demozoo_url": "https://demozoo.org/productions/145154/",
+   "id": 145154,
+   "title": "Second Reality",
+   "author_nicks": [
+    {
+     "name": "SIDRIP Alliance",
+     "abbreviation": "SRA",
+     "releaser": {
+      "url": "https://demozoo.org/api/v1/releasers/43766/?format=json",
+      "id": 43766,
+      "name": "SIDRIP Alliance",
+      "is_group": true
+     }
+    }
+   ],
+   "author_affiliation_nicks": [],
+   "release_date": "2015-09-12",
+   "supertype": "production",
+   "platforms": [],
+   "types": [
+    {
+     "url": "https://demozoo.org/api/v1/production_types/34/?format=json",
+     "id": 34,
+     "name": "Video",
+     "supertype": "production"
+    }
+   ],
+   "tags": [
+    "cover-version",
+    "second-reality"
+   ]
+  },
+  {
+   "url": "https://demozoo.org/api/v1/productions/56779/?format=json",
+   "demozoo_url": "https://demozoo.org/productions/56779/",
+   "id": 56779,
+   "title": "Second Reality",
+   "author_nicks": [
+    {
+     "name": "Rayer",
+     "abbreviation": "",
+     "releaser": {
+      "url": "https://demozoo.org/api/v1/releasers/27857/?format=json",
+      "id": 27857,
+      "name": "Rayer",
+      "is_group": false
+     }
+    }
+   ],
+   "author_affiliation_nicks": [],
+   "release_date": "2005-08-20",
+   "supertype": "production",
+   "platforms": [
+    {
+     "url": "https://demozoo.org/api/v1/platforms/18/?format=json",
+     "id": 18,
+     "name": "Mobile"
+    }
+   ],
+   "types": [
+    {
+     "url": "https://demozoo.org/api/v1/production_types/2/?format=json",
+     "id": 2,
+     "name": "64K Intro",
+     "supertype": "production"
+    }
+   ],
+   "tags": [
+    "no-sound",
+    "remake",
+    "second-reality"
+   ]
+  }
+ ]
+}

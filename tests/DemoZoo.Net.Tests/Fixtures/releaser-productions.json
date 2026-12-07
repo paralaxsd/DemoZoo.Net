@@ -1,0 +1,39 @@
+[
+ {
+  "url": "https://demozoo.org/api/v1/productions/114062/?format=json",
+  "demozoo_url": "https://demozoo.org/productions/114062/",
+  "id": 114062,
+  "title": "Masters of Keyboard 2",
+  "author_nicks": [
+   {
+    "name": "Future Crew",
+    "abbreviation": "",
+    "releaser": {
+     "url": "https://demozoo.org/api/v1/releasers/50750/?format=json",
+     "id": 50750,
+     "name": "Future Crew",
+     "is_group": true
+    }
+   }
+  ],
+  "author_affiliation_nicks": [],
+  "release_date": "1988",
+  "supertype": "production",
+  "platforms": [
+   {
+    "url": "https://demozoo.org/api/v1/platforms/16/?format=json",
+    "id": 16,
+    "name": "Atari 8 bit"
+   }
+  ],
+  "types": [
+   {
+    "url": "https://demozoo.org/api/v1/production_types/1/?format=json",
+    "id": 1,
+    "name": "Demo",
+    "supertype": "production"
+   }
+  ],
+  "tags": []
+ }
+]

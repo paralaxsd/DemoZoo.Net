@@ -1,0 +1,35 @@
+{
+ "url": "https://demozoo.org/api/v1/releasers/50750/?format=json",
+ "demozoo_url": "https://demozoo.org/groups/50750/",
+ "id": 50750,
+ "name": "Future Crew",
+ "is_group": true,
+ "nicks": [
+  {
+   "name": "Future Crew",
+   "abbreviation": "",
+   "is_primary_nick": true,
+   "variants": [
+    "Future Crew"
+   ]
+  }
+ ],
+ "member_of": [],
+ "members": [
+  {
+   "member": {
+    "url": "https://demozoo.org/api/v1/releasers/49410/?format=json",
+    "id": 49410,
+    "name": "EGR General Programming"
+   },
+   "is_current": true
+  }
+ ],
+ "subgroups": [],
+ "external_links": [
+  {
+   "link_class": "FujiologyFolder",
+   "url": "https://fujiology.org/8BIT/FUTURE_C/"
+  }
+ ]
+}

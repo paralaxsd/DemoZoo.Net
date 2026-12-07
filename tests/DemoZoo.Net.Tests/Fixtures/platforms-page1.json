@@ -1,0 +1,17 @@
+{
+ "count": 3,
+ "next": "https://demozoo.org/api/v1/platforms/?format=json&page=2",
+ "previous": null,
+ "results": [
+  {
+   "url": "https://demozoo.org/api/v1/platforms/35/?format=json",
+   "id": 35,
+   "name": "Acorn Archimedes"
+  },
+  {
+   "url": "https://demozoo.org/api/v1/platforms/6/?format=json",
+   "id": 6,
+   "name": "Amiga AGA"
+  }
+ ]
+}

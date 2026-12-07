@@ -1,0 +1,25 @@
+{
+ "count": 3,
+ "next": null,
+ "previous": null,
+ "results": [
+  {
+   "url": "https://demozoo.org/api/v1/releasers/50750/?format=json",
+   "id": 50750,
+   "name": "Future Crew",
+   "is_group": true
+  },
+  {
+   "url": "https://demozoo.org/api/v1/releasers/357/?format=json",
+   "id": 357,
+   "name": "Future Crew",
+   "is_group": true
+  },
+  {
+   "url": "https://demozoo.org/api/v1/releasers/118145/?format=json",
+   "id": 118145,
+   "name": "Future Crew",
+   "is_group": true
+  }
+ ]
+}

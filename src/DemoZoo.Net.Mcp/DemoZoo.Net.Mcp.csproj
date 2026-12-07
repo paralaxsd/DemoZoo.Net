@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>demozoo-mcp</ToolCommandName>
+    <PackageId>DemoZoo.Net.Mcp</PackageId>
+    <Description>Model Context Protocol (MCP) stdio server exposing the Demozoo API (demoscene productions, groups, sceners and parties).</Description>
+    <PackageTags>demozoo;demoscene;mcp;modelcontextprotocol</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ModelContextProtocol" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DemoZoo.Net\DemoZoo.Net.csproj" />
+  </ItemGroup>
+
+</Project>
