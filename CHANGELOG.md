@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.1.5] - 2026-12-07
+
+- DemoZoo.Net targets .NET 10 and .NET 11.
+- DemoZoo.Net.Mcp targets .NET 10 and rolls forward to newer runtimes.
+
 ## [0.1.4] - 2026-12-07
 
 - Package icon and NuGet badges in the README.

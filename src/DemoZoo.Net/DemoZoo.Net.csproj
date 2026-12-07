@@ -1,6 +1,8 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
+    <TargetFramework></TargetFramework>
+    <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
     <PackageId>DemoZoo.Net</PackageId>
     <Description>Typed .NET client for the Demozoo API (demozoo.org): productions, releasers, parties, party series, platforms, production types and the live search.</Description>
     <PackageTags>demozoo;demoscene;api;client</PackageTags>
