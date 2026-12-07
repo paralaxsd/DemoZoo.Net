@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.4] - 2026-12-07
+
+- Package icon and NuGet badges in the README.
+
 ## [0.1.3] - 2026-12-07
 
 - DemoZoo.Net: typed client for the Demozoo API (productions, releasers,

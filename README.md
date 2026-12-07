@@ -1,5 +1,8 @@
 # DemoZoo.Net
 
+[![NuGet version](https://badge.fury.io/nu/DemoZoo.Net.svg)](https://badge.fury.io/nu/DemoZoo.Net)
+[![NuGet version](https://badge.fury.io/nu/DemoZoo.Net.Mcp.svg)](https://badge.fury.io/nu/DemoZoo.Net.Mcp)
+
 A typed .NET client for the [Demozoo](https://demozoo.org) API, and an MCP stdio server on top of it.
 
 | Package | What |
