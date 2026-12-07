@@ -1,7 +1,7 @@
 # DemoZoo.Net
 
-[![NuGet version](https://badge.fury.io/nu/DemoZoo.Net.svg)](https://badge.fury.io/nu/DemoZoo.Net)
-[![NuGet version](https://badge.fury.io/nu/DemoZoo.Net.Mcp.svg)](https://badge.fury.io/nu/DemoZoo.Net.Mcp)
+[![DemoZoo.Net](https://img.shields.io/nuget/v/DemoZoo.Net?label=DemoZoo.Net)](https://www.nuget.org/packages/DemoZoo.Net)
+[![DemoZoo.Net.Mcp](https://img.shields.io/nuget/v/DemoZoo.Net.Mcp?label=DemoZoo.Net.Mcp)](https://www.nuget.org/packages/DemoZoo.Net.Mcp)
 
 A typed .NET client for the [Demozoo](https://demozoo.org) API, and an MCP stdio server on top of it.
 
