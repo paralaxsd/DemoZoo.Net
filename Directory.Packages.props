@@ -9,7 +9,7 @@
     <PackageVersion Include="Nerdbank.GitVersioning" Version="3.10.94" />
     <!-- DemoZoo.Net.Mcp -->
     <PackageVersion Include="ModelContextProtocol" Version="2.4.1" />
-    <PackageVersion Include="Microsoft.Extensions.Hosting" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
     <!-- DemoZoo.Net.Build -->
     <PackageVersion Include="Fallout.Common" Version="10.5.0" />
     <!-- DemoZoo.Net.Tests -->
