@@ -11,7 +11,7 @@
     <PackageVersion Include="ModelContextProtocol" Version="2.4.1" />
     <PackageVersion Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
     <!-- DemoZoo.Net.Build -->
-    <PackageVersion Include="Fallout.Common" Version="10.5.0" />
+    <PackageVersion Include="Fallout.Common" Version="10.5.1" />
     <!-- DemoZoo.Net.Tests -->
     <PackageVersion Include="coverlet.collector" Version="10.1.1" />
     <PackageVersion Include="GitHubActionsTestLogger" Version="3.0.6" />
